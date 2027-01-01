@@ -43,7 +43,7 @@ describe('DataFormat.SCALE', () => {
 
   it('decodes and encodes scale property definitions', () => {
     const json = {
-      type: 'urn:xiot-spec:property:temperature:00000002',
+      type: 'urn:iish-spec:property:temperature:00000002',
       description: { 'en-US': 'Temperature', 'zh-CN': '温度' },
       format: 'scaled16',
       access: ['read', 'notify'],
@@ -55,7 +55,7 @@ describe('DataFormat.SCALE', () => {
     expect(PropertyDefinitionCodec.encode(definition)).to.deep.equal(json)
 
     const json32 = {
-      type: 'urn:xiot-spec:property:temperature:00000003',
+      type: 'urn:iish-spec:property:temperature:00000003',
       description: { 'en-US': 'Temperature', 'zh-CN': '温度' },
       format: 'scaled32',
       access: ['read', 'notify'],
@@ -70,7 +70,7 @@ describe('DataFormat.SCALE', () => {
   it('requires scale for scaled16 and scaled32', () => {
     for (const format of ['scaled16', 'scaled32']) {
       const json = {
-        type: 'urn:xiot-spec:property:temperature:00000004',
+        type: 'urn:iish-spec:property:temperature:00000004',
         description: { 'en-US': 'Temperature' },
         format,
         access: []

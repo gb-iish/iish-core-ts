@@ -12,7 +12,7 @@ export class TemplateHelper {
       service.type.organization = organizationId;
       service.type.model = model;
       service.type.version = version;
-      service.type.style = UrnStyle.XIOT;
+      service.type.style = UrnStyle.IISH;
       service.getProperties().forEach(p => {
         return TemplateHelper.updateProperty(p, organizationId, model, version);
       });
@@ -30,7 +30,7 @@ export class TemplateHelper {
       p.type.organization = groupId;
       p.type.model = model;
       p.type.version = version;
-      p.type.style = UrnStyle.XIOT;
+      p.type.style = UrnStyle.IISH;
     }
   }
 
@@ -39,7 +39,7 @@ export class TemplateHelper {
       a.type.organization = groupId;
       a.type.model = model;
       a.type.version = version;
-      a.type.style = UrnStyle.XIOT;
+      a.type.style = UrnStyle.IISH;
     }
   }
 
@@ -48,7 +48,7 @@ export class TemplateHelper {
       a.type.organization = groupId;
       a.type.model = model;
       a.type.version = version;
-      a.type.style = UrnStyle.XIOT;
+      a.type.style = UrnStyle.IISH;
     }
   }
 

@@ -3,7 +3,7 @@ import 'mocha'
 import { readJsonSync } from 'fs-extra'
 import { sync as globSync } from 'glob'
 import { isEqual } from 'lodash'
-import {MemberCodec} from "../../../../../../../src/xiot/core/spec/codec/rbac/organization/MemberCodec";
+import {MemberCodec} from "../../../../../../../src/iish/core/spec/codec/rbac/organization/MemberCodec";
 
 describe('MemberCodec', () => {
   const files = globSync('./resources/spec/rbac/organization/member/*.json')

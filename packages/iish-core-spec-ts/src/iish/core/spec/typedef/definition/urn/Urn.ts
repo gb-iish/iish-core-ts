@@ -90,8 +90,8 @@ export class Urn extends Extendable {
             this.version = Number.parseInt(a[6], 10);
             this.v2template = a[7];
           } else {
-            // xiot instance type style => urn:homekit-spec:device:fan:00000000:geek:fff:1
-            this.style = UrnStyle.XIOT;
+            // iish instance type style => urn:homekit-spec:device:fan:00000000:geek:fff:1
+            this.style = UrnStyle.IISH;
             this.organization = a[5].toLowerCase();
             this.model = a[6].toLowerCase();
             this.version = Number.parseInt(a[7], 10);
@@ -174,7 +174,7 @@ export class Urn extends Extendable {
         s = `${s}:${this.v2modified}:${this.version}:${this.v2template}`;
         break;
 
-      case UrnStyle.XIOT:
+      case UrnStyle.IISH:
         s = `${s}:${this.organization}:${this.model}:${this.version}`;
         break;
     }

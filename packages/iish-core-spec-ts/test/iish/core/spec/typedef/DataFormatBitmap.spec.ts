@@ -41,7 +41,7 @@ describe('DataFormat.BITMAP', () => {
 
   it('decodes and encodes bitmap property definitions', () => {
     const json = {
-      type: 'urn:xiot-spec:property:fault-list:00000001',
+      type: 'urn:iish-spec:property:fault-list:00000001',
       description: 'Fault List',
       format: '8-bitmap',
       access: ['read', 'notify'],

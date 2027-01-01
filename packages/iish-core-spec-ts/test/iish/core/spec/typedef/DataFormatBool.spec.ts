@@ -10,7 +10,7 @@ import {
 describe('DataFormat.BOOL value-list', () => {
   it('decodes, validates and encodes a bool property definition', () => {
     const json = {
-      type: 'urn:xiot-spec:property:result:00000001',
+      type: 'urn:iish-spec:property:result:00000001',
       description: 'result',
       format: 'bool',
       access: ['read', 'notify'],
@@ -30,7 +30,7 @@ describe('DataFormat.BOOL value-list', () => {
 
   it('rejects a bool value that is not in the value-list', () => {
     const json = {
-      type: 'urn:xiot-spec:property:enabled:00000001',
+      type: 'urn:iish-spec:property:enabled:00000001',
       description: 'Enabled',
       format: 'bool',
       access: ['read', 'notify'],

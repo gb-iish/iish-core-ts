@@ -35,7 +35,7 @@ describe('DataFormat.BITMASK', () => {
 
   it('decodes and encodes bitmask property definitions', () => {
     const json = {
-      type: 'urn:xiot-spec:property:fault-list:00000001',
+      type: 'urn:iish-spec:property:fault-list:00000001',
       description: { 'en-US': 'Fault List', 'zh-CN': '故障列表' },
       format: 'bitmask8',
       access: ['read', 'notify'],

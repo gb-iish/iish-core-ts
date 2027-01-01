@@ -54,7 +54,7 @@ describe('Access', () => {
 
   it('round-trips timed-write property definitions', () => {
     const json = {
-      type: 'urn:xiot-spec:property:timed-write:00000001',
+      type: 'urn:iish-spec:property:timed-write:00000001',
       description: 'Timed Write Property',
       format: 'string',
       access: ['read', 'timed-write', 'notify']
@@ -82,7 +82,7 @@ describe('Access', () => {
   it('round-trips argument and scene property definitions', () => {
     for (const access of [['argument'], ['scene']]) {
       const json = {
-        type: `urn:xiot-spec:property:${access[0]}:00000001`,
+        type: `urn:iish-spec:property:${access[0]}:00000001`,
         description: `${access[0]} Property`,
         format: 'string',
         access

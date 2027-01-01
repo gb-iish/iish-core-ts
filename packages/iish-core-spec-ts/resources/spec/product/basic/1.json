@@ -2,7 +2,7 @@
   "products": [
     {
       "id": "1",
-      "organization": "openxiot",
+      "organization": "gb-iish",
       "model": "j10",
       "template": "urn:homekit-spec:device:lightbulb:00000005:ks:b1:1",
       "icon": "http://xxx/1.png",
