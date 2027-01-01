@@ -1,6 +1,6 @@
 {
   "name": "@gb-iish/iish-core-spec-ts",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "IISH Specification Codec",
   "main": "dist/index.js",
   "module": "dist/index.js",
