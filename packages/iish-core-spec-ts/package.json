@@ -1,0 +1,63 @@
+{
+  "name": "@gb-iish/iish-core-spec-ts",
+  "version": "0.0.1",
+  "description": "IISH Specification Codec",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -fr dist",
+    "test": "mocha -r ts-node/register test/**/*.spec.ts",
+    "lint": "tslint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gb-iish/iish-core-ts.git",
+    "directory": "packages/iish-core-spec-ts"
+  },
+  "keywords": [
+    "iish",
+    "spec",
+    "typescript"
+  ],
+  "author": "gkcity <178915185@gmail.com> (http://github.com/gkcity)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/gb-iish/iish-core-ts/issues"
+  },
+  "homepage": "https://github.com/gb-iish/iish-core-ts#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/chai": "^4.3.0",
+    "@types/fs-extra": "^9.0.13",
+    "@types/glob": "^8.1.0",
+    "@types/lodash": "^4.14.178",
+    "@types/mocha": "^10.0.0",
+    "chai": "^4.3.6",
+    "fs-extra": "^10.0.0",
+    "glob": "^8.0.0",
+    "lodash": "^4.17.21",
+    "mocha": "^10.0.0",
+    "ts-node": "^10.9.0",
+    "tsconfig-paths": "^4.0.0",
+    "tslint": "^6.1.3"
+  },
+  "browser": {
+    "crypto": false
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

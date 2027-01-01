@@ -1,0 +1,39 @@
+{
+  "name": "iish-core-ts",
+  "version": "0.0.1",
+  "private": true,
+  "description": "IISH Core TypeScript",
+  "author": "gkcity",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gb-iish/iish-core-ts"
+  },
+  "workspaces": {
+    "packages": [
+      "packages/*",
+      "samples/node/*"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "clean": "pnpm -r clean",
+    "build": "pnpm --filter @gb-iish/iish-core-spec-ts build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "prebuild": "pnpm --filter \"./packages/**\" install",
+    "prepublish": "pnpm build",
+    "publish:spec": "cd packages/iish-core-spec-ts && pnpm publish --access public --no-git-checks",
+    "publish:all": "pnpm run publish:spec",
+    "version:check": "node -e \"const fs=require('fs');const v=JSON.parse(fs.readFileSync('package.json')).version;['packages/iish-core-spec-ts'].forEach(p=>{const pv=JSON.parse(fs.readFileSync(p+'/package.json')).version;if(pv!==v)throw new Error(p+' version mismatch: '+pv+' vs '+v);});console.log('All versions match:',v)\"",
+    "version:sync": "sync-version packages/*/package.json",
+    "version:list": "sync-version --list packages/*/package.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0 || ^5.8.0",
+    "sync-version": "^1.1.0"
+  }
+}
